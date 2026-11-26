@@ -1,6 +1,7 @@
 """Entry for make.fun: One-Star Review of Something Essential.
 
-A deadpan one-star complaint against sleep, filed in earnest.
+A deadpan one-star complaint against sleep, filed in earnest, with the
+twist saved for the last few words.
 """
 import os
 
